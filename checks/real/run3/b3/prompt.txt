@@ -1,0 +1,12 @@
+You are helping to read two Ottoman Turkish telegrams sent in March 1921 by the Turkish (Ankara) delegation at the Moscow conference, recovered from cipher. Do not use tools, web search or files; answer from your own knowledge of Ottoman Turkish and the context.
+
+Text conventions: Arabic letters without vowel signs, exactly as deciphered. The sender often ran words together, so spaces are unreliable; "_" is a transmitted word divider. ك is kef/gef, ی is ye, ء a hamza, and اء is the way the sender writes آ. The cipher sends letters in groups of two. Radio errors change some letters into other letters. "?" is one letter that could not be read. "…" is a place where one or more groups of two letters were lost.
+
+For each item, read the part between ⟦ ⟧. Give up to 3 readings, most likely first, in Arabic letters with normal word spaces, changing as few letters as possible and keeping the number of letters (except at "…"). If you cannot find a convincing reading, return an empty list; do not force one.
+
+R03: بو بابده _ روسیا حكومتنك _ قطعی ⟦ف???رینی⟧ اوكرنمك
+R07: چیچهرین _ بو ⟦حركتمزویرسفوس _ حكومت _ ملثیه و عسكریسن?باشلرینغتورثلرضزا _ اولتیماطوم ویریحرلر⟧ دییه اكلات…
+R14: ستالین ⟦بورانك⟧ مركز قومیتهسنده _ شرق ایشلرنده یكانه سوز صاحبی
+R18: فكرنده اولدیغنی سویلهدیكی بی…لد … ⟦احیدكیپا…⟧ نشر ایدیلن _ تلغرفلر بزی مشكل موقعه قویمقدهدر
+
+Return JSON only: {"answers":[{"id":"R03","candidates":["..."]}, ...]} with every item.
