@@ -1,6 +1,6 @@
 # Search for an earlier reading
 
-State on 28 December 2026. No earlier decipherment or printed text of the two telegrams was found.
+State on 29 December 2026. No earlier decipherment or printed text of the two telegrams was found.
 
 **Searched**
 - cyphersolver catalogue, issues and pull requests: 12071 was listed as open.
