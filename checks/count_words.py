@@ -2,7 +2,8 @@
 
 Aligns the Ottoman reading with the uncorrected decryption. A word counts as read only if
 (1) it has no bracket in the reading and (2) every letter of it stands in the raw output,
-in order and with nothing in between. Prints every place where the two disagree.
+in order and with nothing in between. Spaces are ignored on both sides, because the cipher often
+leaves them out. Prints every place where the two disagree.
 """
 import re, sys, pathlib
 sys.stdout.reconfigure(encoding='utf8')
@@ -19,7 +20,7 @@ def raw(frames):
                 for m in re.finditer(r'‹..›|⟨[^⟩]*⟩|…|.', line):
                     g = m.group()
                     if g == ' ': continue
-                    if g[0] == '⟨': out += ['?']*(2 if len(g) == 7 else 1)
+                    if g[0] == '⟨': out += ['?']*(2 if len(g) >= 5 else 1)   # 3 digits or more: two letters
                     else: out.append('?' if len(g) > 1 or g == '…' else g)
     return out
 
@@ -27,6 +28,7 @@ def words(which):
     t = (R/'solution/reading_12071.md').read_text(encoding='utf8')
     t = [s for s in re.findall(r'### [^\n]*(?:Osmanlı|Ottoman)[^\n]*\n(.*?)\n### ', t, re.S)][which]
     t = re.sub(r'/…/', ' ', t)
+    assert not re.search(r'[^\s(]\[\.\.\. \d+\]|\[\.\.\. \d+\][^\s.,،؛)]', t), 'a fragment joined to [... N] would count as a word: write [...]'
     t = re.sub(r'\[\.\.\. (\d+)\]', lambda m: ' '+' '.join(['[@]']*int(m.group(1)))+' ', t)
     # a bracket can span a space: close and reopen it so each word keeps its own mark
     o, inside = '', False
@@ -62,15 +64,17 @@ def main(name, which, frames):
         else: al.append((None, j-1)); j -= 1
     al.reverse()
     pos = {a: b for a, b in al if a is not None}
-    good, bad, loose = 0, [], []
+    good, bad, loose, where = 0, [], [], []
     for k, w in enumerate(W):
         idx = [x for x in range(n) if q[x][2] == k]
         br = '[' in w or '?' in w
         p = [pos[x] for x in idx]
         got = [y for y in p if y is not None]
         span = ''.join(r[min(got):max(got)+1]) if got else '-'
-        exact = norm(w) in span or all(y is not None and r[y] == q[x][0] for x, y in zip(idx, p)) and all(b-a == 1 for a, b in zip(p, p[1:]))
-        if not br and exact: good += 1
+        if norm(w) in span and len(span) > len(norm(w)):   # same letter twice, equal cost: take the unbroken run
+            f = min(got)+span.find(norm(w)); p = list(range(f, f+len(norm(w))))
+        exact = all(y is not None and r[y] == q[x][0] for x, y in zip(idx, p)) and all(b-a == 1 for a, b in zip(p, p[1:]))
+        if not br and exact: good += 1; where.append((w, p))
         elif not br: bad.append((w, span))
         # letters outside brackets must stand in the raw output too
         if br and '?' not in w and any(not q[x][1] and (y is None or r[y] not in (q[x][0], '?')) for x, y in zip(idx, p)): loose.append((w, span))
@@ -84,6 +88,7 @@ def main(name, which, frames):
     print('  unmarked but not exact:', bad)
     print('  marked, but a letter outside the brackets is not in the raw output:', loose)
     print('  raw letters not in the reading:', extra)
+    return where                             # exact words with their positions in the raw output
 
 if __name__ == '__main__':
     main('Telegram A', 0, ('0892', '0893'))

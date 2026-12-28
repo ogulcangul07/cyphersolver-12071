@@ -27,28 +27,40 @@ print(f'Telegram B, two-digit codes: {hit} of {len(known)} get the same letter a
 print('  codes in B that the A-only key lacks or reads differently:',
       ' '.join(sorted({q for q in known if held.get(q) != final[''.join(sorted(q))]})))
 
+dk = lambda k: {q for q in set(known) if k.get(q) == final[''.join(sorted(q))]}
+print(f'  different codes: {len(dk(held))} of {len(set(known))}')
+
 def stream(key):
-    out = []
+    """Letters of Telegram B under a key, each with the number of its two-digit code."""
+    out, n = [], 0
     for g in groups:
         if re.fullmatch(r'\d{5}', g):
             for q in (g[:2], g[3:]):
-                v = key(q)
-                if v == ' ': continue
-                out += list(v.replace('L', 'لا')) if v else ['?']
-        else: out += ['?']*(2 if len(g) == 5 else 1)
+                v = key(q); n += 1
+                if v != ' ': out += [(c, n) for c in (v.replace('L', 'لا') if v else '?')]
+        else:
+            for _ in range(2 if len(g) >= 3 else 1): n += 1; out.append(('?', n))
     return out
-words = [w for w in W.words(1) if '[' not in w and '?' not in w]
+fs = stream(lambda q: final.get(''.join(sorted(q))))
+assert [c for c, _ in fs] == W.raw(('0891',)), 'transcription and decryption2.txt do not run in step'
+# every word the final key reads, as the exact run of codes that spells it
+words = [(W.norm(w), fs[p[0]][1], fs[p[-1]][1]) for w, p in W.main('Telegram B', 1, ('0891',))]
 def count(key):
-    text = ''.join(stream(key)); found = at = 0
-    for w in words:                   # in order, never going back
-        p = text.find(W.norm(w), at)
-        if 0 <= p < at+60: found += 1; at = p+len(W.norm(w))
-    return found
+    t = stream(key)
+    return sum(''.join(c for c, n in t if a <= n <= b) == w for w, a, b in words)
 rng = random.Random(7); ctl = []
 for _ in range(300):
     v = list(held.values()); rng.shuffle(v); q = dict(zip(held, v)); ctl.append(count(q.get))
-print(f'Telegram B, words read letter for letter: {count(held.get)} of the {len(words)} that the final key gives; '
+print(f'Telegram B, words read letter for letter at their own place: {count(held.get)} of the {len(words)} that the final key gives; '
       f'300 shuffled keys: mean {np.mean(ctl):.1f}, most {max(ctl)}')
+# harder control: letters are exchanged only between codes of similar frequency in Telegram B
+fr = C.Counter(pairs); order = sorted(held, key=lambda q: -fr[q]); ctl = []
+for _ in range(300):
+    q = {}
+    for i in range(0, len(order), 8):
+        k = order[i:i+8]; v = [held[x] for x in k]; rng.shuffle(v); q.update(zip(k, v))
+    ctl.append(count(q.get))
+print(f'  300 keys shuffled only among codes of similar frequency: mean {np.mean(ctl):.1f}, most {max(ctl)}')
 
 L = np.fromfile(D/'lm_boun.bin', np.float32).reshape((V,)*4)
 c = list(map(int, (D/'ct_891.txt').read_text().split()[2:]))
