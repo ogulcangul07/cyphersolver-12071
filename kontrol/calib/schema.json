@@ -1,0 +1,1 @@
+{"type":"object","properties":{"answers":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string"},"candidates":{"type":"array","items":{"type":"string"}}},"required":["id","candidates"]}}},"required":["answers"]}

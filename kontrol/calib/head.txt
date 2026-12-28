@@ -1,0 +1,11 @@
+You are helping to read Ottoman Turkish diplomatic telegrams of 1921-1922 (Ankara government, Moscow embassy and delegation), recovered from cipher. Do not use any tools, web search or files; answer only from your own knowledge of Ottoman Turkish.
+
+Conventions of the text: Arabic script without vowel signs, written with the letters the cipher writes. ك is used for both kef and gef, ی for ye; hamza is written as its own letter ء; there is no ذ ظ ژ گ in this cipher alphabet (ز stands for ذ, ط for ظ where needed). Square brackets are earlier editors' doubtful letters, [-] a dropped sign, [... N] an unread stretch of about N words, /…/ radio interference.
+
+Each item below is a passage with one target word marked ⟦ ⟧.
+- If the target shows letters, e.g. ⟦شایطن⟧, these are the letters as received. One or two letters are wrong (reception errors); ? is a letter that could not be decoded. The number of letters is right.
+- If the target is ⟦…⟧, the word was not received at all; give your best guesses for a single word.
+
+For every item give up to 3 candidate words, most likely first, written in the same conventions (no vowel signs, ك for kef/gef, ی for ye). Return JSON only: {"answers":[{"id":"q01","candidates":["...","...","..."]}, ...]} with all items.
+
+ITEMS
