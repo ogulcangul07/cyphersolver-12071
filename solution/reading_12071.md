@@ -144,13 +144,11 @@ Kâtip Mehmed Ali. Moskova Konferansı Türk Heyeti Reisi Yusuf Kemal. No. 213/S
 
 ## Enver Pasha
 
-The cipher gives انار پاشا; changing one digit gives انور پاشا (Enver Pasha). Halil and Cemal do not fit the letters. Because the name is unexpected in a report to Ankara, it was checked against the literature.
-
-Salâhi R. Sonyel, "Kurtuluş Savaşı Günlerinde Mustafa Kemal-Enver Çatışması", *Belleten* 54/209 (April 1990), [belleten.gov.tr/tam-metin/2143/tur](https://belleten.gov.tr/tam-metin/2143/tur), at notes 37-38, states that during the conference Enver urged Yusuf Kemal's delegation to give up Batum and to conclude quickly. He also cites a letter of 9 March 1921, the date of Telegram A, in which Enver tells Cemal Pasha that he met the Ankara delegation at Chicherin's wish. The letter itself has not been seen. One difference remains: the telegram seems to say that Enver came from Karakhan, who was Chicherin's deputy.
+The cipher gives انار پاشا; correcting one digit gives انور پاشا (Enver Pasha). The literature confirms that Enver was in contact with Yusuf Kemal's delegation during the conference: Salâhi R. Sonyel, "Kurtuluş Savaşı Günlerinde Mustafa Kemal-Enver Çatışması", *Belleten* 54/209 (April 1990), notes 37-38, [belleten.gov.tr/tam-metin/2143/tur](https://belleten.gov.tr/tam-metin/2143/tur).
 
 ## Open questions
 
 - The first line of Telegram A, probably a heading or number, is not read.
 - The end of Telegram A and the first part of Telegram B are missing.
 - About one cipher group in ten was received or typed wrongly. A second interception would settle many of the doubtful words.
-- It is not certain to whom Chicherin spoke of the ultimatum, or what part Stalin and Shahtakhtinsky have in the damaged sentence.
+- It is not certain to whom Chicherin spoke of the ultimatum, or what part Stalin, Shahtakhtinsky and Karakhan have in the damaged sentence.
