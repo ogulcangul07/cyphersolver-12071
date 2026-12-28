@@ -1,29 +1,31 @@
-# Moskova'dan Ankara'ya iki şifreli telgraf, Mart 1921
+[Türkçe](README.tr.md)
 
-Yusuf Kemal Bey başkanlığındaki Türk heyetinin Moskova Konferansı sırasında Ankara'ya gönderdiği iki şifreli telgrafın çözümü ve okuma taslağı. cyphersolver kataloğunda [12071](https://github.com/dbourdeau/cyphersolver/issues/4583) numaralı belge.
+# Two enciphered telegrams from Moscow to Ankara, March 1921
 
-**Durum: taslak.** Metin kısmen okundu. Osmanlıca bilen bir uzman henüz kontrol etmedi.
+Decipherment and draft reading of two telegrams sent to Ankara by the Turkish delegation under Yusuf Kemal Bey during the Moscow Conference. Catalogue number 12071 in cyphersolver ([working notice](https://github.com/dbourdeau/cyphersolver/issues/4583)).
 
-- **Belge:** NARA RG 59, 861.00/8443, mikrofilm M316 rulo 40, kare 0891-0893. İstanbul'daki Amerikan Yüksek Komiserliği'nin telsizden aldığı kopyalar. Kare 0887-0888, Allen W. Dulles'ın 16 Mart 1921 tarihli ön yazısı.
-- **Şifre:** Beşli rakam grupları. 1-2. ve 4-5. haneler birer harf, ortadaki hane dolgu. Bir kod ters çevrilince aynı harfi verir.
-- **Yöntem:** Anahtar yalnızca şifreli metinden, Osmanlıca bir dil modeli ve benzetimli tavlama ile bulundu.
+**Status: draft.** The text is read in part: 71.9% of the words of the telegram of 9 March and 79.7% of the words of the telegram of about 14 March. No reader of Ottoman Turkish has checked it yet.
 
-## Klasörler
+- **Document:** NARA RG 59, 861.00/8443, microfilm M316 roll 40, frames 0891-0893: radio intercepts typed for the US High Commission in Constantinople. Frames 0887-0888 are the covering despatch of 16 March 1921, signed by Allen W. Dulles.
+- **Cipher:** five-digit groups. Digits 1-2 and 4-5 each stand for a letter, and the middle digit is padding. A code and its reverse give the same letter.
+- **Method:** the key was recovered from the ciphertext alone, with a language model of Ottoman Turkish and simulated annealing.
 
-| Klasör | İçerik |
+## Contents
+
+| Folder | Contents |
 |---|---|
-| `taramalar` | Belgenin taramaları |
-| `transkripsiyon` | Rakam grupları: `t` elle okunan, `o` OCR ile düzeltilen |
-| `cozum` | Anahtar, düzeltilmemiş ham çözüm, okuma ve çeviriler |
-| `kod` | Çözücü ve kontrol betikleri |
-| `kontrol` | Kelime tamamlama testi ve sonuçları |
+| `scans` | Images of the document |
+| `transcription` | Digit groups: `t` files read by eye, `o` files corrected with OCR |
+| `solution` | Key, unedited decryption, reading and translations |
+| `code` | Solver and checking scripts |
+| `checks` | Word-restoration test and its results |
 
-Betikler çalışma sırasında yazıldıkları gibi duruyor. Dosya yolları bu klasör düzenine henüz uyarlanmadı.
+The scripts are kept as they were used during the work. Their paths have not been adapted to this folder layout yet, and the notes in the reading file are still in Turkish.
 
-## Emek ve yapay zekâ
+## Credit and use of AI
 
-- **ogulcangul07:** belgenin seçimi, çalışmanın yönetimi, okumanın sorgulanması.
-- **Anthropic Claude (Opus 5.5 ve 5.6):** transkripsiyon, anahtarın bulunması, okuma, çeviri ve kaynak taraması.
-- **Google Gemini 4 Carbon:** kelime tamamlama testinde ikinci okuyucu.
+- **ogulcangul07:** chose the document, directed the work and questioned the reading.
+- **Anthropic Claude (Opus 5.5 and 5.6):** transcription, key recovery, reading, translations and source search.
+- **Google Gemini 4 Carbon:** second reader in the word-restoration test.
 
-`kontrol/calib` içindeki test metinleri cyphersolver projesindeki aziz1922 (João Costa, CC BY 4.0) ve alifuad1921 (Craig Vander Galien) okumalarından alındı.
+The test texts in `checks/calib` come from the cyphersolver readings of aziz1922 (João Costa, CC BY 4.0) and alifuad1921 (Craig Vander Galien).
