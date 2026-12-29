@@ -2,9 +2,9 @@
 
 # Two enciphered telegrams from Moscow to Ankara, March 1921
 
-Decipherment and draft reading of two telegrams sent to Ankara by the Turkish delegation under Yusuf Kemal Bey during the Moscow Conference. Catalogue number 12071 in cyphersolver ([working notice](https://github.com/dbourdeau/cyphersolver/issues/4583)).
+Decipherment and reading of two telegrams sent to Ankara by the Turkish delegation under Yusuf Kemal Bey during the Moscow Conference. Catalogue number 12071 in cyphersolver ([working notice](https://github.com/dbourdeau/cyphersolver/issues/4583)).
 
-**Status: draft.** The text is read in part: 211 of about 300 words of the telegram of 9 March (70.3%) and 91 of about 111 words of the telegram of about 14 March (82.0%) follow letter for letter from the key alone. No reader of Ottoman Turkish has checked it yet.
+**Status: key recovered, text read in part.** 211 of about 300 words of the telegram of 9 March (70.3%) and 91 of about 111 words of the telegram of about 14 March (82.0%) follow letter for letter from the key alone. No reader of Ottoman Turkish has checked it yet.
 
 - **Document:** NARA RG 59, 861.00/8443, microfilm M316 roll 40, frames 0891-0893: radio intercepts typed for the US High Commission in Constantinople. Frames 0887-0888 are the covering despatch of 16 March 1921, signed by Allen W. Dulles.
 - **Cipher:** five-digit groups. Digits 1-2 and 4-5 each stand for a letter, and the middle digit is padding. A code and its reverse give the same letter. Some letters have two codes, three codes stand for a space and one for lam-alif. The whole table, with the codes that are not solved, is in [solution/KEY.md](solution/KEY.md).

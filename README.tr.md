@@ -2,9 +2,9 @@
 
 # Moskova'dan Ankara'ya iki şifreli telgraf, Mart 1921
 
-Yusuf Kemal Bey başkanlığındaki Türk heyetinin Moskova Konferansı sırasında Ankara'ya gönderdiği iki şifreli telgrafın çözümü ve okuma taslağı. cyphersolver kataloğunda [12071](https://github.com/dbourdeau/cyphersolver/issues/4583) numaralı belge.
+Yusuf Kemal Bey başkanlığındaki Türk heyetinin Moskova Konferansı sırasında Ankara'ya gönderdiği iki şifreli telgrafın çözümü ve okunuşu. cyphersolver kataloğunda [12071](https://github.com/dbourdeau/cyphersolver/issues/4583) numaralı belge.
 
-**Durum: taslak.** Metin kısmen okundu. 9 Mart telgrafının yaklaşık 300 kelimesinden 211'i (%70,3), yaklaşık 14 Mart tarihli telgrafın yaklaşık 111 kelimesinden 91'i (%82,0) yalnız anahtardan harfi harfine çıkıyor. Osmanlıca bilen bir uzman henüz kontrol etmedi.
+**Durum: anahtar bulundu, metin kısmen okundu.** 9 Mart telgrafının yaklaşık 300 kelimesinden 211'i (%70,3), yaklaşık 14 Mart tarihli telgrafın yaklaşık 111 kelimesinden 91'i (%82,0) yalnız anahtardan harfi harfine çıkıyor. Osmanlıca bilen bir uzman henüz kontrol etmedi.
 
 - **Belge:** NARA RG 59, 861.00/8443, mikrofilm M316 rulo 40, kare 0891-0893. İstanbul'daki Amerikan Yüksek Komiserliği'nin telsizden aldığı kopyalar. Kare 0887-0888, Allen W. Dulles'ın 16 Mart 1921 tarihli ön yazısı.
 - **Şifre:** Beşli rakam grupları. 1-2. ve 4-5. haneler birer harf, ortadaki hane dolgu. Bir kod ters çevrilince aynı harfi verir.
