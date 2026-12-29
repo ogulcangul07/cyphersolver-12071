@@ -10,6 +10,7 @@ State on 30 December 2026. No earlier decipherment of the two telegrams was foun
 **Searched**
 - cyphersolver catalogue, issues and pull requests: 12071 was listed as open.
 - Zenodo and the web, in English and Turkish.
+- Ali Fuat Cebesoy, *Moskova Hâtıraları* (Istanbul, 1955), pp. 138-150, read on 30 December 2026 by Oğulcan Gül: **neither telegram is printed there.** He took part in the conference and tells it in his own words, without the three commissions, the ultimatum or Enver Pasha's visit. Three points agree with the telegrams: the delegation had met Stalin before the conference opened (night of 22-23 February, p. 139), breaks in the talks were settled by Stalin (p. 141), and the Russians were uneasy about the London conference (pp. 141-142). He also says that Karakhan was not a delegate (p. 146), which has to be weighed with the doubtful "[Karahan]" in Telegram A. The rest of the book has not been read.
 - Esat Arslan's article in *Belleten* on the US interview with Yusuf Kemal of July 1921 (report 2657-T-140), [belleten.gov.tr](https://belleten.gov.tr/tam-metin-pdf/2462/tur): a different document; it does not mention these telegrams.
 - Salâhi R. Sonyel, *Belleten* 54/209 (1990), [belleten.gov.tr](https://belleten.gov.tr/tam-metin/2143/tur): describes the same days of the conference, not these telegrams.
 - NARA M316 roll 40, frames 0870-0920: no other Turkish cipher. The covering despatch (frames 0887-0888) asks to be told if the Department of State breaks the cipher.
@@ -22,7 +23,7 @@ State on 30 December 2026. No earlier decipherment of the two telegrams was foun
   - Pages with "Angora" that were noticed are Soviet messages in other ciphers: 660 part 1, PDF 8 (Soviet embassy, January 1921) and 660 part 8, PDF 112-115 (Mdivani in Kars, January 1921).
 
 **Not searched yet**
-- Yusuf Kemal Tengirşenk, *Vatan Hizmetinde*, pp. 216-230, and Ali Fuat Cebesoy, *Moskova Hatıraları* (1955), about pp. 138-150. First to be checked.
+- Yusuf Kemal Tengirşenk, *Vatan Hizmetinde*, pp. 216-230. First to be checked.
 - Turkish archives (Foreign Ministry, ATASE, TİTE), and the edition of Ali Fuat's Moscow correspondence by Aslan and Toker (2015).
 - The text of the HW 12 decrypts named above, and Foreign Office files FO 371.
 - Minutes of the Moscow conference in the Russian foreign policy archive.
