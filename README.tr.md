@@ -28,9 +28,7 @@ Yusuf Kemal Bey başkanlığındaki Türk heyetinin Moskova Konferansı sırası
 
 - **Oğulcan Gül** ([ogulcangul07](https://github.com/ogulcangul07)): belgenin seçimi, çalışmanın yönetimi, okumanın sorgulanması.
 - **Anthropic Claude (Opus 5.5 ve 5.6):** transkripsiyon, anahtarın bulunması, okuma, çeviri ve kaynak taraması.
-- **Google Gemini 4 Carbon:** şüpheli kelimelerde ve kelime tamamlama testinde ikinci okuyucu.
-- **Google Gemini 4 Neon:** biten taslağın denetimi. Düzeltmeleri işlenmeden önce rakamlarla karşılaştırıldı.
-- **Google Gemini 4 Hydrogen ve Claude Haiku:** kopya ararken Polonya arşivi sayfalarının okunması ([PRIOR_ART.md](PRIOR_ART.md)).
+- **Google Gemini 4 (Carbon ve Neon):** şüpheli kelimelerin ikinci okunuşu ve metnin denetimi.
 
 `checks/calib` içindeki test metinleri cyphersolver projesindeki aziz1922 (João Costa, CC BY 4.0) ve alifuad1921 (Craig Vander Galien) okumalarından alındı.
 
