@@ -52,7 +52,7 @@ The scripts in `code` are kept as they were used during the work, with their old
 
 ## Credit and use of AI
 
-- **ogulcangul07:** chose the document, directed the work and questioned the reading.
+- **Oğulcan Gül** ([ogulcangul07](https://github.com/ogulcangul07)): chose the document, directed the work and questioned the reading.
 - **Anthropic Claude (Opus 5.5 and 5.6):** transcription, key recovery, reading, translations and source search.
 - **Google Gemini 4 Carbon:** second reader of the doubtful words and in the word-restoration test.
 - **Google Gemini 4 Neon:** review of the finished draft. Its corrections were checked against the digits before they were entered.
@@ -61,3 +61,7 @@ The scripts in `code` are kept as they were used during the work, with their old
 The test texts in `checks/calib` come from the cyphersolver readings of aziz1922 (João Costa, CC BY 4.0) and alifuad1921 (Craig Vander Galien).
 
 The language model in `data/lm_boun.bin` is computed from the Universal Dependencies treebank UD_Ottoman_Turkish-BOUN (CC BY-SA 4.0).
+
+## Licence
+
+The reading, transliteration, translations, key tables, transcription and notes are © 2026 Oğulcan Gül, licensed under [CC BY 4.0](LICENSE). Not covered: the scans (records of the US National Archives), the texts by others in `checks/calib`, the language model `data/lm_boun.bin` (CC BY-SA 4.0) and the scripts.
