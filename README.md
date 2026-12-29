@@ -56,6 +56,7 @@ The scripts in `code` are kept as they were used during the work, with their old
 - **Anthropic Claude (Opus 5.5 and 5.6):** transcription, key recovery, reading, translations and source search.
 - **Google Gemini 4 Carbon:** second reader of the doubtful words and in the word-restoration test.
 - **Google Gemini 4 Neon:** review of the finished draft. Its corrections were checked against the digits before they were entered.
+- **Google Gemini 4 Hydrogen and Claude Haiku:** reading of the Polish intercept pages in the search for copies ([PRIOR_ART.md](PRIOR_ART.md)).
 
 The test texts in `checks/calib` come from the cyphersolver readings of aziz1922 (João Costa, CC BY 4.0) and alifuad1921 (Craig Vander Galien).
 
