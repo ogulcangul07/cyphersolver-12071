@@ -10,6 +10,8 @@ Decipherment and reading of two telegrams sent to Ankara by the Turkish delegati
 - **Cipher:** five-digit groups. Digits 1-2 and 4-5 each stand for a letter, and the middle digit is padding. A code and its reverse give the same letter. Some letters have two codes, three codes stand for a space and one for lam-alif. The whole table, with the codes that are not solved, is in [solution/KEY.md](solution/KEY.md).
 - **Method:** the key was recovered from the ciphertext alone, with a language model of Ottoman Turkish and simulated annealing. For the final key the model also contained the published readings of two other Turkish ciphers of the period (aziz1922 and alifuad1921). The held-out test below used the BOUN treebank only.
 
+**Compared with a printed source.** After the decipherment, one sentence of the telegram of 9 March was found almost word for word in a report of the Ankara Foreign Ministry published in 2014 (Usta and Akal, *Atatürk Yolu* 54, [p. 237](https://dergipark.org.tr/tr/download/article-file/618749)). Only the tense of the last word differs, and the word left open in the reading turned out to be *hudutları* (frontiers). This confirms that sentence, not the whole reading. Details: [PRIOR_ART.md](PRIOR_ART.md).
+
 ## A test that could have failed
 
 The key was recovered a second time from Telegram A alone and applied unchanged to Telegram B, which had played no part in finding it.

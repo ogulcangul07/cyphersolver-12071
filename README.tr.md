@@ -11,6 +11,8 @@ Yusuf Kemal Bey başkanlığındaki Türk heyetinin Moskova Konferansı sırası
 - **Yöntem:** Anahtar yalnızca şifreli metinden, Osmanlıca bir dil modeli ve benzetimli tavlama ile bulundu.
 - **Sınama:** Anahtar yalnız A telgrafından yeniden çıkarıldı ve hiç değiştirilmeden B telgrafına uygulandı. B'de okunan 91 kelimenin 67'sini kendi yerinde harfi harfine verdi. Harfleri karıştırılmış 300 anahtarın en iyisi 1 kelimede, yalnız benzer sıklıktaki kodları karıştırılmış 300 anahtarın en iyisi 4 kelimede kaldı.
 
+**Basılı kaynakla karşılaştırma.** Çözümden sonra, 9 Mart telgrafının bir cümlesi 2014'te yayımlanan bir Ankara Dışişleri raporunda neredeyse aynen bulundu (Usta ve Akal, *Atatürk Yolu* 54, [s. 237](https://dergipark.org.tr/tr/download/article-file/618749)). Tek fark son kelimenin zamanı; boş bıraktığımız kelime de "hudutları" çıktı. Bu, okumanın tamamını değil o cümleyi doğrular. Ayrıntılar: [PRIOR_ART.md](PRIOR_ART.md).
+
 ## Klasörler
 
 | Klasör | İçerik |
