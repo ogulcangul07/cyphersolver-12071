@@ -36,6 +36,8 @@ Each five-digit group holds two letters: digits 1-2 and digits 4-5. The middle d
 | پ | p | 33 (8) |
 | ض | z, d | 26/62 (8) |
 
+**Long a.** The cipher writes آ as two letters, alif and hamza (13 or 31, then 55): in Telegram A, آلتی, آچیلدیغنی, آرسنده, آرامزده, آیروجه and آرزو. The reading writes آ, and this is not marked as a change.
+
 **Not solved:** 07 (2), 08 (2), 06 (2), 09 (1), 02 (1), 47 (1), 68 (1), 38 (1), 49 (1), 34 (1), 00 (1). They are 14 of 2378 code occurrences, and many are probably reception or typing errors. The letters ذ, ظ and ژ have not been found in the telegrams.
 
 # Legend of `decryption2.txt`
